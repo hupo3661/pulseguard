@@ -1,0 +1,11 @@
+# Build products (host and QNX cross-compiled binaries)
+/pulseguard
+/baseline
+/monitor
+/sensor_sim
+/watchdog
+
+# QEMU images and run logs
+/images/
+*.img
+*.log

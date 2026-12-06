@@ -1,0 +1,22 @@
+PulseGuard core starting: period=10000000 ns deadline=2000000 ns frames=1400
+t= 1.0s hr= 73.9 spo2=97.9 state=NORMAL    jitter_max=  0.69 ms misses=0
+t= 2.0s hr= 75.4 spo2=97.7 state=NORMAL    jitter_max=  0.88 ms misses=0
+t= 3.0s hr= 76.0 spo2=97.6 state=NORMAL    jitter_max=  0.88 ms misses=0
+[watchdog] state NORMAL -> WARNING (frame 300) state=WARNING misses_total=1
+[watchdog] state WARNING -> CRITICAL (frame 302) state=CRITICAL misses_total=3
+[watchdog] state CRITICAL -> SAFE_MODE (frame 304) state=SAFE_MODE misses_total=5
+t= 4.0s hr= 75.6 spo2=97.5 state=SAFE_MODE jitter_max=  2.61 ms misses=6
+t= 5.0s hr= 74.4 spo2=97.5 state=SAFE_MODE jitter_max=  2.61 ms misses=6
+t= 6.0s hr= 72.6 spo2=97.4 state=SAFE_MODE jitter_max=  2.61 ms misses=6
+t= 7.0s hr= 70.6 spo2=97.4 state=SAFE_MODE jitter_max=  2.61 ms misses=6
+t= 8.0s hr= 69.0 spo2=97.4 state=SAFE_MODE jitter_max=  2.61 ms misses=9
+t= 9.0s hr= 68.1 spo2=97.5 state=SAFE_MODE jitter_max=  2.61 ms misses=9
+t=10.0s hr= 68.2 spo2=97.6 state=SAFE_MODE jitter_max=  2.61 ms misses=9
+t=11.0s hr= 69.2 spo2=97.7 state=SAFE_MODE jitter_max=  2.61 ms misses=9
+t=12.0s hr= 70.9 spo2=97.8 state=SAFE_MODE jitter_max=  2.61 ms misses=9
+[watchdog] state SAFE_MODE -> NORMAL (frame 1202) state=NORMAL misses_total=9
+[watchdog] state NORMAL -> WARNING (frame 1213) state=WARNING misses_total=10
+t=13.0s hr= 72.8 spo2=97.9 state=WARNING   jitter_max=  2.70 ms misses=10
+[watchdog] state WARNING -> NORMAL (frame 1313) state=NORMAL misses_total=10
+t=14.0s hr= 74.6 spo2=98.0 state=NORMAL    jitter_max=  2.70 ms misses=10
+DONE frames=1400 misses=10 jitter_max=2.70 ms jitter_avg=0.103 ms final_state=NORMAL
